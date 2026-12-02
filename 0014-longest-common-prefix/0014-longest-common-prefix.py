@@ -1,14 +1,14 @@
-class Solution(object):
-    def longestCommonPrefix(self, strs):
-        """
-        :type strs: List[str]
-        :rtype: str
-        """
-        fWord=strs[0]
-        cString = ""
-        for i in range(len(fWord)):
-            for j in range(len(strs)):
-                if len(strs[j])<=i or fWord[i] != strs[j][i]:
-                    return cString
-            cString += strs[j][i]
-        return cString
+class Solution:
+    def longestCommonPrefix(self, strs: List[str]) -> str:
+        target = strs[0]
+        length = len(strs)
+        if length == 1: return strs[0]
+        final = float('inf')
+        for word in strs:
+            i=0
+            for ch1,ch2 in zip(word,target):
+                if ch1 != ch2:
+                    break
+                i+=1
+            final = min(final,i)
+        return target[:final]
