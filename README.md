@@ -84,6 +84,7 @@ Collection of my soloutions to some LeetCode questions to ace the coding intervi
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ahmedryasser/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/ahmedryasser/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0014-longest-common-prefix](https://github.com/ahmedryasser/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0091-decode-ways](https://github.com/ahmedryasser/Leetcode/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/ahmedryasser/Leetcode/tree/master/0127-word-ladder) |
 | [0257-binary-tree-paths](https://github.com/ahmedryasser/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -353,6 +354,7 @@ Collection of my soloutions to some LeetCode questions to ace the coding intervi
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ahmedryasser/Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/ahmedryasser/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/ahmedryasser/Leetcode/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ahmedryasser/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/ahmedryasser/Leetcode/tree/master/0036-valid-sudoku) |
@@ -624,4 +626,8 @@ Collection of my soloutions to some LeetCode questions to ace the coding intervi
 |  |
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/ahmedryasser/Leetcode/tree/master/0196-delete-duplicate-emails) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ahmedryasser/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
