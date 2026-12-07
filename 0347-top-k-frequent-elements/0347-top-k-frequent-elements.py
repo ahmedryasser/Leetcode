@@ -1,12 +1,11 @@
-import heapq
-from collections import Counter
 class Solution:
-    def topKFrequent(self, nums: List[int], k: int) -> List[int]:
-        counts = Counter(nums)
-        heap = []
-        heapq.heapify(heap)
-        for item,count in counts.items():
-            heapq.heappush(heap , (count,item))
-            if len(heap)>k:
-                heapq.heappop(heap)
-        return [char for _,char in heap]
+    def topKFrequent(self, nums: list[int], k: int) -> list[int]:
+        vals = {}
+        for num in nums:
+            if num in vals:
+                vals[num]+=1
+            else:
+                vals[num]=1
+        k_arr= sorted(vals.values(), reverse=True)[:k]
+        return [key for key,val in vals.items() if val in k_arr]
+       
