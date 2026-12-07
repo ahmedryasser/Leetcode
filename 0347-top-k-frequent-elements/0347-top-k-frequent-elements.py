@@ -6,6 +6,6 @@ class Solution:
                 vals[num]+=1
             else:
                 vals[num]=1
-        k_arr= sorted(vals.values(), reverse=True)[:k]
+        k_arr= set(sorted(vals.values(), reverse=True)[:k])
         return [key for key,val in vals.items() if val in k_arr]
        
