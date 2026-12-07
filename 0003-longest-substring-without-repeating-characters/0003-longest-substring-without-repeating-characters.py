@@ -8,6 +8,5 @@ class Solution:
                 l=vals[ch]+1
             vals[ch]=r
             r+=1
-            print(l,r,ch)
             top = max(r-l,top)
         return top
