@@ -1,3 +1,4 @@
+from collections import deque
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -6,14 +7,14 @@
 #         self.right = right
 class Solution:
     def minDepth(self, root: TreeNode | None) -> int:
-        def height(node):
-            if not node:
-                return 0
-            left = height(node.left)
-            right = height(node.right)
-            if left>0 and right>0:
-                return 1+ min(left,right) 
-            else:
-                return 1 + right if left == 0 else 1+left
-        
-        return height(root)
+        queue = deque()
+        if root: queue.append((root,1))
+        while queue:
+            node,h = queue.popleft()
+            if not node.left and not node.right:
+                return h
+            if node.left:
+                queue.append((node.left,h+1))
+            if node.right:
+                queue.append((node.right,h+1))
+        return 0
