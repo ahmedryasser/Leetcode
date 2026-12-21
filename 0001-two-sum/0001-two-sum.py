@@ -2,7 +2,7 @@ class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
         vals = {}
         for i, num in enumerate(nums):
-            if num in vals:
-                return [vals[num],i]
-            vals[target-num] = i
+            if target-num in vals:
+                return [vals[target-num],i]
+            vals[num] = i
         return -1
